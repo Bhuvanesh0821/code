@@ -1,17 +1,13 @@
 class Solution {
     public int reverse(int x) {
-        int result = 0;
+        int r = 0;
         while (x != 0) {
-            int digit = x % 10;
+            int d = x % 10;
+            int n = r * 10 + d;
+            if ((n - d) / 10 != r) return 0;
+            r = n;
             x /= 10;
-            
-            if (result > Integer.MAX_VALUE / 10 || 
-                (result == Integer.MAX_VALUE / 10 && digit > 7)) return 0;
-            if (result < Integer.MIN_VALUE / 10 || 
-                (result == Integer.MIN_VALUE / 10 && digit < -8)) return 0;
-            
-            result = result * 10 + digit;
         }
-        return result;
+        return r;
     }
 }
