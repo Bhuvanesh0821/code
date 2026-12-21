@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0044-wildcard-matching](https://github.com/Bhuvanesh0821/code/tree/master/0044-wildcard-matching) |
 | [0049-group-anagrams](https://github.com/Bhuvanesh0821/code/tree/master/0049-group-anagrams) |
 | [0065-valid-number](https://github.com/Bhuvanesh0821/code/tree/master/0065-valid-number) |
+| [0067-add-binary](https://github.com/Bhuvanesh0821/code/tree/master/0067-add-binary) |
 | [0068-text-justification](https://github.com/Bhuvanesh0821/code/tree/master/0068-text-justification) |
 | [0071-simplify-path](https://github.com/Bhuvanesh0821/code/tree/master/0071-simplify-path) |
 | [0072-edit-distance](https://github.com/Bhuvanesh0821/code/tree/master/0072-edit-distance) |
@@ -171,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0043-multiply-strings](https://github.com/Bhuvanesh0821/code/tree/master/0043-multiply-strings) |
 | [0054-spiral-matrix](https://github.com/Bhuvanesh0821/code/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/Bhuvanesh0821/code/tree/master/0059-spiral-matrix-ii) |
+| [0067-add-binary](https://github.com/Bhuvanesh0821/code/tree/master/0067-add-binary) |
 | [0068-text-justification](https://github.com/Bhuvanesh0821/code/tree/master/0068-text-justification) |
 | [2274-keep-multiplying-found-values-by-two](https://github.com/Bhuvanesh0821/code/tree/master/2274-keep-multiplying-found-values-by-two) |
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/Bhuvanesh0821/code/tree/master/2946-matrix-similarity-after-cyclic-shifts) |
@@ -189,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0060-permutation-sequence](https://github.com/Bhuvanesh0821/code/tree/master/0060-permutation-sequence) |
 | [0062-unique-paths](https://github.com/Bhuvanesh0821/code/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/Bhuvanesh0821/code/tree/master/0066-plus-one) |
+| [0067-add-binary](https://github.com/Bhuvanesh0821/code/tree/master/0067-add-binary) |
 | [0149-max-points-on-a-line](https://github.com/Bhuvanesh0821/code/tree/master/0149-max-points-on-a-line) |
 | [0189-rotate-array](https://github.com/Bhuvanesh0821/code/tree/master/0189-rotate-array) |
 | [0877-stone-game](https://github.com/Bhuvanesh0821/code/tree/master/0877-stone-game) |
@@ -202,6 +205,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/Bhuvanesh0821/code/tree/master/0029-divide-two-integers) |
+| [0067-add-binary](https://github.com/Bhuvanesh0821/code/tree/master/0067-add-binary) |
 | [1018-binary-prefix-divisible-by-5](https://github.com/Bhuvanesh0821/code/tree/master/1018-binary-prefix-divisible-by-5) |
 | [1930-unique-length-3-palindromic-subsequences](https://github.com/Bhuvanesh0821/code/tree/master/1930-unique-length-3-palindromic-subsequences) |
 ## Prefix Sum
