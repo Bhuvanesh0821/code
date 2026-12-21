@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0071-simplify-path](https://github.com/Bhuvanesh0821/code/tree/master/0071-simplify-path) |
 | [0072-edit-distance](https://github.com/Bhuvanesh0821/code/tree/master/0072-edit-distance) |
 | [0076-minimum-window-substring](https://github.com/Bhuvanesh0821/code/tree/master/0076-minimum-window-substring) |
+| [0079-word-search](https://github.com/Bhuvanesh0821/code/tree/master/0079-word-search) |
 | [0087-scramble-string](https://github.com/Bhuvanesh0821/code/tree/master/0087-scramble-string) |
 | [0115-distinct-subsequences](https://github.com/Bhuvanesh0821/code/tree/master/0115-distinct-subsequences) |
 | [0126-word-ladder-ii](https://github.com/Bhuvanesh0821/code/tree/master/0126-word-ladder-ii) |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/Bhuvanesh0821/code/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/Bhuvanesh0821/code/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/Bhuvanesh0821/code/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/Bhuvanesh0821/code/tree/master/0079-word-search) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Bhuvanesh0821/code/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/Bhuvanesh0821/code/tree/master/0085-maximal-rectangle) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/Bhuvanesh0821/code/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
@@ -330,6 +332,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0064-minimum-path-sum](https://github.com/Bhuvanesh0821/code/tree/master/0064-minimum-path-sum) |
 | [0073-set-matrix-zeroes](https://github.com/Bhuvanesh0821/code/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/Bhuvanesh0821/code/tree/master/0074-search-a-2d-matrix) |
+| [0079-word-search](https://github.com/Bhuvanesh0821/code/tree/master/0079-word-search) |
 | [0085-maximal-rectangle](https://github.com/Bhuvanesh0821/code/tree/master/0085-maximal-rectangle) |
 | [0212-word-search-ii](https://github.com/Bhuvanesh0821/code/tree/master/0212-word-search-ii) |
 | [1301-number-of-paths-with-max-score](https://github.com/Bhuvanesh0821/code/tree/master/1301-number-of-paths-with-max-score) |
@@ -358,6 +361,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0047-permutations-ii](https://github.com/Bhuvanesh0821/code/tree/master/0047-permutations-ii) |
 | [0077-combinations](https://github.com/Bhuvanesh0821/code/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/Bhuvanesh0821/code/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/Bhuvanesh0821/code/tree/master/0079-word-search) |
 | [0126-word-ladder-ii](https://github.com/Bhuvanesh0821/code/tree/master/0126-word-ladder-ii) |
 | [0140-word-break-ii](https://github.com/Bhuvanesh0821/code/tree/master/0140-word-break-ii) |
 | [0212-word-search-ii](https://github.com/Bhuvanesh0821/code/tree/master/0212-word-search-ii) |
@@ -374,6 +378,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/Bhuvanesh0821/code/tree/master/0079-word-search) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Bhuvanesh0821/code/tree/master/0124-binary-tree-maximum-path-sum) |
 | [1306-jump-game-iii](https://github.com/Bhuvanesh0821/code/tree/master/1306-jump-game-iii) |
 ## Binary Tree
